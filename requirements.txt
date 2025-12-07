@@ -1,0 +1,32 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# PDF parsing
+pdfplumber==0.11.0
+PyPDF2==3.0.1
+
+# DOCX parsing
+python-docx==1.1.0
+
+# DOC, RTF parsing
+# textract==1.6.5  # Commented out due to dependency conflicts with pdfplumber
+# For DOC/RTF support, install separately: pip install textract==1.6.3
+
+# OCR for images
+pytesseract==0.3.10
+Pillow==10.2.0
+
+# Text processing
+python-magic==0.4.27
+regex==2023.12.25
+
+# Resume parsing
+pyresparser==1.0.6
+spacy==3.7.2
+nltk==3.8.1
+
+# Async support
+aiofiles==23.2.1

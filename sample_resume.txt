@@ -1,0 +1,54 @@
+JOHN DOE
+Senior Software Engineer
+john.doe@email.com | +1-555-123-4567 | linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced Software Engineer with 8+ years of expertise in full-stack development, cloud architecture, and team leadership. Proven track record of delivering scalable solutions and mentoring junior developers.
+
+TECHNICAL SKILLS
+Programming Languages: Python, JavaScript, TypeScript, Java, Go
+Frameworks: React, Django, Flask, Spring Boot, Node.js, FastAPI
+Cloud & DevOps: AWS, Docker, Kubernetes, Terraform, CI/CD, Jenkins
+Databases: PostgreSQL, MySQL, MongoDB, Redis
+Tools: Git, JIRA, Confluence, VS Code
+
+WORK EXPERIENCE
+
+Senior Software Engineer
+Tech Corp, San Francisco, CA
+January 2019 - Present
+• Led development of microservices architecture serving 1M+ daily active users
+• Implemented CI/CD pipelines reducing deployment time by 60%
+• Mentored team of 5 junior developers, improving code quality and delivery speed
+• Designed and built REST APIs using Python FastAPI and Node.js
+• Migrated legacy monolith to cloud-native architecture on AWS
+
+Software Engineer
+StartupXYZ, New York, NY
+June 2017 - December 2018
+• Developed full-stack features using React and Django
+• Built automated testing suite increasing code coverage from 40% to 85%
+• Collaborated with product team to define technical requirements
+• Optimized database queries improving application performance by 40%
+
+Junior Developer
+WebDev Solutions, Boston, MA
+July 2015 - May 2017
+• Developed responsive web applications using HTML, CSS, JavaScript
+• Fixed bugs and added features to existing codebases
+• Participated in code reviews and agile ceremonies
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+University of California, Berkeley
+Graduated: May 2015
+GPA: 3.7/4.0
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect - Associate (2021)
+• Certified Kubernetes Administrator (CKA) (2020)
+
+PROJECTS
+• Open Source Contributor: Active contributor to Django and React projects on GitHub
+• Personal Blog: Built and deployed a tech blog using Next.js and hosted on Vercel
